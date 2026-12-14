@@ -1,7 +1,0 @@
-AI use disclosure — CHEM 13 Asynchronous Activity No. 4 (Build It, Read It)
-
-Software used:
-- DOE Workbench (Version 1.1) by J. R. B. Barajas (2026), the course software, for all four designs, the effects, ANOVA, diagnostics, graphs, project files and reports.
-
-AI tool used:
-- Claude (Anthropic). Claude was just used to compile the results into a portfolio basically using it like a "collager". Also for double checking if already correct.
